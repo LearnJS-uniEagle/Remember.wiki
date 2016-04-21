@@ -1,0 +1,25 @@
+string: `"a string"`
+
+```js
+var str = "some string"
+str.length
+str.substring(1,2) //o, index >= 1 , < 2
+```
+
+comment: `//some comment`
+
+`confirm("some confirmation msg") //will show a confirmation dialog`
+
+`prompt("some input needed") //will show a dialog to input some text`
+
+`console.log("some log information") //log some msg into console`
+
+```js
+// if statement is same to c++
+if (true) {
+  console.log(true)
+} else {
+  console.log(false)
+}
+```
+
