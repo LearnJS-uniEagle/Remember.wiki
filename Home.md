@@ -32,3 +32,14 @@ var functionName = function(param1, param2) {
 // call function
 var result = functionName(param1, param2);
 ```
+
+```js
+// scope of var
+var outerVar = 1
+var aFunction = function(){
+  outerVar //1
+  var outerVar = 2
+  outerVar = 3 //inner scope value of 2
+}
+outerVar //value of 1
+```
