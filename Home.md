@@ -23,3 +23,12 @@ if (true) {
 }
 ```
 
+```js
+// function define
+var functionName = function(param1, param2) {
+  // do something
+  return 0
+};
+// call function
+var result = functionName(param1, param2);
+```
