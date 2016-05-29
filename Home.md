@@ -24,6 +24,13 @@ if (true) {
 ```
 
 ```js
+// for statement is same to c++
+for (var counter = 1; counter < 11; counter++) {
+	console.log(counter);
+}
+```
+
+```js
 // function define
 var functionName = function(param1, param2) {
   // do something
