@@ -31,6 +31,20 @@ for (var counter = 1; counter < 11; counter++) {
 ```
 
 ```js
+//while, same to c++
+while(someCondition){
+  dothimething
+}
+```
+
+```js
+// do while, use this for the case that you want the loop run at least once
+do {
+  do something
+} while (condition)
+```
+
+```js
 // function define
 var functionName = function(param1, param2) {
   // do something
